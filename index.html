@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio professionnel de développeur Front-End — Découvrez mes compétences, projets et services en HTML, CSS, Bootstrap 5, JavaScript." />
+  <title>Aristide ASSIA — Développeur Front-End</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=exercise" />
+  <link href="assets/css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Port<span>folio</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="nav-link btn-cv" href="assets/docs/cv.pdf" download>
+              <i class="bi bi-download me-1"></i>CV
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="accueil">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+
+        <!-- Text -->
+        <div class="col-lg-6">
+          <div class="hero-badge">
+            <i class="bi bi-stars"></i> Disponible pour de nouveaux projets
+          </div>
+          <h1>
+            Bonjour, je suis<br>
+            <span class="highlight">Aristide ASSIA</span><br>
+            <span id="typewriter" data-words="Développeur Front-End|Intégrateur Web|Créateur d'UI Modernes"></span><span
+              class="text-primary-c">|</span>
+          </h1>
+          <p class="hero-desc">
+            Je crée des interfaces web modernes, rapides et responsives qui allient design et performance. Passionné
+            par l'expérience utilisateur et le code propre.
+          </p>
+          <div class="hero-btns">
+            <a href="projects.html" class="btn-primary-c">
+              <i class="bi bi-grid-3x3-gap-fill"></i> Voir mes projets
+            </a>
+            <a href="contact.html" class="btn-outline-c">
+              <i class="bi bi-envelope-fill"></i> Me contacter
+            </a>
+
+
+          </div>
+
+          <!-- Stats -->
+          <div class="hero-stats">
+            <div>
+              <span class="hero-stat-num" data-counter="10" data-suffix="+">0</span>
+              <span class="hero-stat-label">Projets réalisés</span>
+            </div>
+            <div>
+              <span class="hero-stat-num" data-counter="98" data-suffix="%">0</span>
+              <span class="hero-stat-label">Clients satisfaits</span>
+            </div>
+            <div>
+              <span class="hero-stat-num" data-counter="1" data-suffix="an+">0</span>
+              <span class="hero-stat-label">D'expérience</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image -->
+        <div class="col-lg-6">
+          <div class="hero-image-wrap">
+            <div class="hero-blob-bg"></div>
+            <div class="hero-avatar-placeholder">
+              <img src="assets/images/OS8A2435.JPG" alt="Aristide ASSIA" style="border-radius:10px">
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== À PROPOS RAPIDE ===================== -->
+  <section class="section-py bg-alt" id="about-quick">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-5">
+          <div class="about-quick-img-placeholder" style="
+            width:100%; height:300px; border-radius:22px;
+            background:linear-gradient(135deg, #ede9fe, #e0f2fe);
+            display:flex; align-items:center; justify-content:center;
+            font-size:7rem; color:#818cf8; box-shadow:0 20px 40px rgba(99,102,241,.15);">
+            <img src="assets/images/a-propos.jpg" alt="image-apropos" style="border-radius: 5px;">
+          </div>
+        </div>
+        <div class="col-lg-7 reveal">
+          <div class="about-quick-badge"><i class="bi bi-person-circle"></i> À propos de moi</div>
+          <div class="title-line"></div>
+          <h2 class="section-title">Passionné par le <span style="color:var(--clr-primary)">Web Front-End</span></h2>
+          <p class="text-muted-c mt-3">
+            Développeur Front-End formé chez GoMyCode, j'aime construire des interfaces web qui ne se contentent pas
+            de fonctionner — elles doivent également impressionner. Je combine rigueur technique et sens du design pour
+            livrer des projets qui dépassent les attentes.
+          </p>
+          <ul class="about-quick-features">
+            <li><i class="bi bi-check-circle-fill"></i> Interfaces responsives et accessibles</li>
+            <li><i class="bi bi-check-circle-fill"></i> Code HTML/CSS/JS propre et maintenable</li>
+            <li><i class="bi bi-check-circle-fill"></i> Intégration fidèle des maquettes Figma</li>
+            <li><i class="bi bi-check-circle-fill"></i> Sensible à la performance et au SEO</li>
+          </ul>
+          <a href="about.html" class="btn-primary-c">
+            <i class="bi bi-arrow-right-circle-fill"></i> En savoir plus
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMPÉTENCES ===================== -->
+  <section class="section-py" id="competences">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="title-line mx-auto"></div>
+        <h2 class="section-title">Mes <span style="color:var(--clr-primary)">Compétences</span></h2>
+        <p class="section-subtitle">Les technologies que je maîtrise pour créer des interfaces web modernes.</p>
+      </div>
+
+      <!-- Skill Cards -->
+      <div class="row g-3 mb-5">
+        <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="skill-card">
+            <div class="skill-icon"
+              style="background:linear-gradient(135deg,rgba(227,79,38,.12),rgba(227,79,38,.06));color:#e34f26;">
+              <i class="bi bi-filetype-html"></i>
+            </div>
+            <h5>HTML5</h5>
+            <p>Sémantique & accessibilité</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="skill-card">
+            <div class="skill-icon"
+              style="background:linear-gradient(135deg,rgba(21,114,182,.12),rgba(21,114,182,.06));color:#1572b6;">
+              <i class="bi bi-filetype-css"></i>
+            </div>
+            <h5>CSS3</h5>
+            <p>Flexbox, Grid, Animations</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="skill-card">
+            <div class="skill-icon"
+              style="background:linear-gradient(135deg,rgba(126,80,221,.12),rgba(126,80,221,.06));color:#7952b3;">
+              <i class="bi bi-bootstrap-fill"></i>
+            </div>
+            <h5>Bootstrap 5</h5>
+            <p>Composants & système de grille</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="skill-card">
+            <div class="skill-icon"
+              style="background:linear-gradient(135deg,rgba(247,223,30,.12),rgba(247,223,30,.06));color:#f7df1e;">
+              <i class="bi bi-braces"></i>
+            </div>
+            <h5>JavaScript</h5>
+            <p>DOM, ES6+, Interactions</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="skill-card">
+            <div class="skill-icon"><i class="bi bi-phone"></i></div>
+            <h5>Responsive Design</h5>
+            <p>Mobile-first, Media Queries</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="skill-card">
+            <div class="skill-icon"
+              style="background:linear-gradient(135deg,rgba(240,80,50,.12),rgba(240,80,50,.06));color:#f05032;">
+              <i class="bi bi-git"></i>
+            </div>
+            <h5>Git & GitHub</h5>
+            <p>Versionning & collaboration</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="skill-card">
+            <div class="skill-icon"
+              style="background:linear-gradient(135deg,rgba(10,207,131,.12),rgba(10,207,131,.06));color:#0acf83;">
+              <i class="bi bi-vector-pen"></i>
+            </div>
+            <h5>Figma</h5>
+            <p>Prototypes & maquettes UI</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 reveal">
+          <div class="skill-card">
+            <div class="skill-icon"><i class="bi bi-search"></i></div>
+            <h5>SEO de base</h5>
+            <p>Balises, méta, accessibilité</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill Bars -->
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>HTML / CSS</span><span>90%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Bootstrap 5</span><span>85%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>JavaScript</span><span>75%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="75"></div>
+            </div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Responsive Design</span><span>88%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+          </div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Git / GitHub</span><span>70%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="70"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== PROJETS EN VEDETTE ===================== -->
+  <section class="section-py bg-alt" id="projets">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="title-line mx-auto"></div>
+        <h2 class="section-title">Projets <span style="color:var(--clr-primary)">en vedette</span></h2>
+        <p class="section-subtitle">Une sélection de mes meilleures réalisations front-end.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="project-card">
+            <div class="project-card-img-placeholder"><i class="bi bi-shop"></i></div>
+            <div class="project-card-body">
+              <div class="project-card-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Bootstrap</span>
+              </div>
+              <h4>Site Vitrine Restaurant</h4>
+              <p>Landing page moderne pour un restaurant avec menu interactif, galerie et formulaire de réservation.</p>
+              <div class="project-card-links">
+                <a href="#" class="project-link-btn project-link-demo"><i class="bi bi-eye-fill"></i> Démo</a>
+                <a href="#" class="project-link-btn project-link-code"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="project-card">
+            <div class="project-card-img-placeholder" style="color:#f59e0b;"><i class="bi bi-scooter"></i></div>
+            <div class="project-card-body">
+              <div class="project-card-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">JavaScript</span>
+              </div>
+              <h4>Site Salle de Sport</h4>
+              <p>Site complet pour une salle de gym avec section tarifs, programmes d'entraînement et contact.</p>
+              <div class="project-card-links">
+                <a href="#" class="project-link-btn project-link-demo"><i class="bi bi-eye-fill"></i> Démo</a>
+                <a href="#" class="project-link-btn project-link-code"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="project-card">
+            <div class="project-card-img-placeholder" style="color:#10b981;"><i class="bi bi-globe2"></i></div>
+            <div class="project-card-body">
+              <div class="project-card-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Bootstrap</span>
+              </div>
+              <h4>Site Touristique</h4>
+              <p>Plateforme touristique pour la Côte d'Ivoire avec galerie, destinations et hébergements.</p>
+              <div class="project-card-links mt-5">
+                <a href="#" class="project-link-btn project-link-demo"><i class="bi bi-eye-fill"></i> Démo</a>
+                <a href="#" class="project-link-btn project-link-code"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5 reveal">
+        <a href="projects.html" class="btn-outline-c">
+          <i class="bi bi-grid-3x3-gap-fill"></i> Voir tous les projets
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="section-py" id="services">
+    <div class="container">
+      <div class="text-center reveal">
+        <div class="title-line mx-auto"></div>
+        <h2 class="section-title">Mes <span style="color:var(--clr-primary)">Services</span></h2>
+        <p class="section-subtitle">Ce que je peux faire pour vous aider à établir votre présence en ligne.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-layout-text-window-reverse"></i></div>
+            <h4>Création de sites vitrines</h4>
+            <p>Des sites professionnels pour présenter votre activité, vos services et votre identité de marque.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="service-card">
+            <div class="service-icon" style="background:linear-gradient(135deg,#f59e0b,#d97706);"><i
+                class="bi bi-lightning-charge-fill"></i></div>
+            <h4>Landing Pages Modernes</h4>
+            <p>Pages de conversion optimisées, rapides et visuellement percutantes pour vos campagnes.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="service-card">
+            <div class="service-icon" style="background:linear-gradient(135deg,#10b981,#059669);"><i
+                class="bi bi-phone-fill"></i></div>
+            <h4>Responsive Design</h4>
+            <p>Adaptation mobile, tablette et desktop pour une expérience parfaite sur tous les écrans.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="service-card">
+            <div class="service-icon" style="background:linear-gradient(135deg,#8b5cf6,#7c3aed);"><i
+                class="bi bi-palette-fill"></i></div>
+            <h4>Intégration HTML/CSS/Bootstrap</h4>
+            <p>Transformation fidèle de vos maquettes Figma en pages web interactives et accessibles.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="service-card">
+            <div class="service-icon" style="background:linear-gradient(135deg,#06b6d4,#0891b2);"><i
+                class="bi bi-arrow-repeat"></i></div>
+            <h4>Refonte d'Interface UI</h4>
+            <p>Modernisation de votre site existant avec un design actuel et une meilleure expérience utilisateur.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="service-card">
+            <div class="service-icon" style="background:linear-gradient(135deg,#f43f5e,#e11d48);"><i
+                class="bi bi-tools"></i></div>
+            <h4>Maintenance & Mises à jour</h4>
+            <p>Mise à jour du contenu, correction de bugs et améliorations légères sur des sites existants.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== POURQUOI MOI ===================== -->
+  <section class="section-py bg-alt">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-5 reveal">
+          <div class="title-line"></div>
+          <h2 class="section-title">Pourquoi travailler <span style="color:var(--clr-primary)">avec moi ?</span></h2>
+          <p class="text-muted-c mt-3">
+            Je m'engage à livrer un travail de qualité, dans les délais convenus, avec une communication claire tout au
+            long du projet.
+          </p>
+        </div>
+        <div class="col-lg-7 reveal">
+          <div class="why-item">
+            <div class="why-icon"><i class="bi bi-code-slash"></i></div>
+            <div>
+              <h5>Code propre & organisé</h5>
+              <p>Un code lisible, commenté et facile à maintenir, suivant les meilleures pratiques du web.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><i class="bi bi-stars"></i></div>
+            <div>
+              <h5>Design moderne & premium</h5>
+              <p>Des interfaces visuellement attractives qui reflètent le professionnalisme de votre marque.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><i class="bi bi-phone"></i></div>
+            <div>
+              <h5>100% Responsive</h5>
+              <p>Chaque projet est testé et optimisé pour tous les appareils et tailles d'écran.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><i class="bi bi-clock-fill"></i></div>
+            <div>
+              <h5>Respect des délais</h5>
+              <p>Je m'engage sur des délais réalistes et je les respecte avec rigueur et transparence.</p>
+            </div>
+          </div>
+          <div class="why-item mb-0">
+            <div class="why-icon"><i class="bi bi-chat-dots-fill"></i></div>
+            <div>
+              <h5>Communication fluide</h5>
+              <p>Des échanges réguliers pour m'assurer que le projet correspond bien à vos attentes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="cta-section">
+    <div class="container position-relative" style="z-index:1;">
+      <div class="reveal">
+        <h2>Vous avez un projet web en tête ?</h2>
+        <p>Je suis disponible pour transformer vos idées en interfaces web modernes et performantes. Parlons-en !</p>
+        <a href="contact.html" class="btn-cta-white">
+          <i class="bi bi-send-fill"></i> Discutons de votre projet
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">Port<span>folio</span></div>
+          <p>Développeur Front-End passionné par la création d'interfaces web modernes, responsives et accessibles.
+          </p>
+          <div class="footer-socials">
+            <a href="https://github.com/assiaaristide" class="footer-social" title="GitHub"><i
+                class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/aristide-gnago-assia-70a22216?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              class="footer-social" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://wa.me/2250100080867" class="footer-social" title="WhatsApp"><i
+                class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2 offset-lg-1">
+          <h5 class="mb-3" style="font-size:.95rem;">Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-house-fill me-1"></i> Accueil</a></li>
+            <li><a href="about.html"><i class="bi bi-person me-1"></i> À propos</a></li>
+            <li><a href="projects.html"><i class="bi bi-grid me-1"></i> Projets</a></li>
+            <li><a href="services.html"><i class="bi bi-briefcase me-1"></i> Services</a></li>
+            <li><a href="contact.html"><i class="bi bi-envelope me-1"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5 class="mb-3" style="font-size:.95rem;">Services</h5>
+          <ul class="footer-links">
+            <li><a href="services.html">Sites vitrines</a></li>
+            <li><a href="services.html">Landing Pages</a></li>
+            <li><a href="services.html">Responsive Design</a></li>
+            <li><a href="services.html">Intégration UI</a></li>
+            <li><a href="services.html">Maintenance</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5 class="mb-3" style="font-size:.95rem;">Contact</h5>
+          <ul class="footer-links">
+            <li><i class="bi bi-envelope-fill me-2" style="color:var(--clr-primary-light);"></i>assia.aristide@gmail.com
+            </li>
+            <li><i class="bi bi-geo-alt-fill me-2" style="color:var(--clr-primary-light);"></i>Abidjan, Côte d'Ivoire
+            </li>
+            <li><i class="bi bi-clock-fill me-2" style="color:var(--clr-primary-light);"></i>Disponible maintenant</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="mb-0">© 2025 Portfolio — Aristide ASSIA. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top-btn" id="scrollTop" title="Retour en haut"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Main JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
